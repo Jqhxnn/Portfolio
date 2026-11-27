@@ -1,5 +1,6 @@
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
+import Image from "next/image";
 
 export const metadata = {
   title: "Projects",
@@ -66,6 +67,43 @@ export default function Projects() {
                 </div>
               </div>
 
+              <h3>RA Kaden Website</h3>
+
+              <Image src={"/kaden.webp"} alt="RA Kaden" width={1919} height={994} className={"project-image"} lazyload />
+
+              <p>
+                RA Kaden is a legal services website that provides information and resources for clients.
+              </p>
+
+              <a
+                  href="https://kaden.jqhxnn.me"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link"
+              >
+                View Project
+                <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                >
+                  <path d="M7 17L17 7M17 7H7M17 7V17" />
+                </svg>
+              </a>
+            </div>
+
+            <div className="project fade show">
+              <div className="project-top">
+                <span className="project-year">2026</span>
+                <div className="project-tags">
+                  <span className="tech-tag">Next.js</span>
+                  <span className="tech-tag">React</span>
+                </div>
+              </div>
+
               <h3>Portfolio Website</h3>
 
               <p>
@@ -104,6 +142,8 @@ export default function Projects() {
 
               <h3>UCCLI</h3>
 
+              <Image src={"/uccli_help.webp"} alt="UCCLI Help" width={444} height={172} className={"project-image"} lazyload />
+
               <p>
                 UCCLI is a terminal application that lets you convert units with simple commands.
               </p>
@@ -138,6 +178,8 @@ export default function Projects() {
               </div>
 
               <h3>BlockPreventer</h3>
+
+              <Image src={"/blockprev.gif"} alt="BlockPreventer Demo" width={640} height={360} className={"project-image"} lazyload />
 
               <p>
                 BlockPreventer is a Minecraft plugin that disabled block breaking for players.

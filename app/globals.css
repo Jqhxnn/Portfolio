@@ -310,6 +310,14 @@ a {
   height: 12px;
 }
 
+.project-image {
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+  pointer-events: none;
+  margin-bottom: 12px;
+}
+
 .about {
   max-width: 580px;
 }

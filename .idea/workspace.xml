@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="3f8a1ed5-9cbe-4a5e-a8aa-589aace514e9" name="Changes" comment="made fonts load from local files (gdpr compliance)">
+      <change beforePath="$PROJECT_DIR$/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/app/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/projects/page.js" beforeDir="false" afterPath="$PROJECT_DIR$/app/projects/page.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/home/johann/WebstormProjects/Portfolio" value="3LbPx8P92lNfhweL158BxmWm4ES" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Jqhxnn&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Jqhxnn/Portfolio.git&quot;,
+    &quot;accountId&quot;: &quot;007f0a1f-6cdc-404a-8372-510d03013393&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3I8myNS5fvlaJfRviU67okMO7Cx" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
+    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/johann/WebstormProjects/Portfolio&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;io.github.pandier.intellijdiscordrp.settings.DiscordSettingsConfigurable&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/home/johann/.local/share/JetBrains/Toolbox/apps/webstorm/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;
+  }
+}</component>
+  <component name="RunManager" selected="npm.Next.js: server-side">
+    <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:1212/">
+      <method v="2" />
+    </configuration>
+    <configuration name="Next.js: server-side" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10968.77" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3f8a1ed5-9cbe-4a5e-a8aa-589aace514e9" name="Changes" comment="" />
+      <created>1787154823906</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1787154823906</updated>
+      <workItem from="1787154824913" duration="2648000" />
+      <workItem from="1787327187506" duration="18000" />
+      <workItem from="1789920857756" duration="107000" />
+      <workItem from="1789925692957" duration="15000" />
+      <workItem from="1789925767056" duration="7000" />
+      <workItem from="1791383177555" duration="811000" />
+      <workItem from="1792251255119" duration="23000" />
+      <workItem from="1793632370789" duration="1898000" />
+      <workItem from="1793719476704" duration="2177000" />
+      <workItem from="1793721660469" duration="648000" />
+      <workItem from="1793806822157" duration="43000" />
+      <workItem from="1794238047006" duration="181000" />
+      <workItem from="1794238274040" duration="2517000" />
+      <workItem from="1794322699148" duration="80000" />
+      <workItem from="1794409173866" duration="679000" />
+      <workItem from="1794833660328" duration="1006000" />
+      <workItem from="1795799827215" duration="195000" />
+      <workItem from="1795800604365" duration="2245000" />
+      <workItem from="1795802865917" duration="668000" />
+    </task>
+    <task id="LOCAL-00001" summary="added 404 page and new nav and reworked hero text">
+      <option name="closed" value="true" />
+      <created>1787156976107</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1787156976108</updated>
+    </task>
+    <task id="LOCAL-00002" summary="hf">
+      <option name="closed" value="true" />
+      <created>1787157340025</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1787157340025</updated>
+    </task>
+    <task id="LOCAL-00003" summary="added scrollbar color">
+      <option name="closed" value="true" />
+      <created>1789920956865</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1789920956865</updated>
+    </task>
+    <task id="LOCAL-00004" summary="improved seo and added logo.webp">
+      <option name="closed" value="true" />
+      <created>1794238831724</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1794238831724</updated>
+    </task>
+    <task id="LOCAL-00005" summary="updated page titles">
+      <option name="closed" value="true" />
+      <created>1794322770026</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1794322770026</updated>
+    </task>
+    <task id="LOCAL-00006" summary="fixed spacing and nav link to projects page">
+      <option name="closed" value="true" />
+      <created>1794834659987</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1794834659987</updated>
+    </task>
+    <task id="LOCAL-00007" summary="made fonts load from local files (gdpr compliance)">
+      <option name="closed" value="true" />
+      <created>1795800872947</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1795800872947</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="added 404 page and new nav and reworked hero text" />
+    <MESSAGE value="hf" />
+    <MESSAGE value="added scrollbar color" />
+    <MESSAGE value="improved seo and added logo.webp" />
+    <MESSAGE value="updated page titles" />
+    <MESSAGE value="fixed spacing and nav link to projects page" />
+    <MESSAGE value="made fonts load from local files (gdpr compliance)" />
+    <option name="LAST_COMMIT_MESSAGE" value="made fonts load from local files (gdpr compliance)" />
+  </component>
+</project>
