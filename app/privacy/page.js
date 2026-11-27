@@ -35,35 +35,16 @@ export default function Privacy() {
                 <div className="project-top">
                   <span className="project-year">Service</span>
                   <div className="project-tags">
-                    <span className="tech-tag">Google Fonts</span>
+                    <span className="tech-tag">Self-hosted</span>
                     <span className="tech-tag">Typography</span>
                   </div>
                 </div>
 
-                <h3>Google Fonts</h3>
+                <h3>Fonts</h3>
 
                 <p>
-                  This site uses the IBM Plex Mono and Inter typefaces provided by Google Fonts. When fonts are loaded from Google&#39;s servers, Google may receive technical information such as your IP address and browser details as part of the request.
+                  The Inter and IBM Plex Mono font files are stored with this site and served from this site&#39;s own domain. Your browser does not request these fonts from Google, so Google does not receive your IP address or browser details through font loading.
                 </p>
-
-                <a
-                  href="https://policies.google.com/privacy"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="project-link"
-                >
-                  View Privacy Policy
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M7 17L17 7M17 7H7M17 7V17" />
-                  </svg>
-                </a>
               </div>
 
               <div className="project fade show">
