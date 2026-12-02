@@ -51,19 +51,19 @@ export default function Privacy() {
                 <div className="project-top">
                   <span className="project-year">Service</span>
                   <div className="project-tags">
-                    <span className="tech-tag">GitHub</span>
-                    <span className="tech-tag">Profile Content</span>
+                    <span className="tech-tag">Discord</span>
+                    <span className="tech-tag">Contact Form</span>
                   </div>
                 </div>
 
-                <h3>GitHub</h3>
+                <h3>Discord</h3>
 
                 <p>
-                  This site fetches public profile information and repository data from GitHub to display open-source projects and contributions. Requests are performed server-side where possible.
+                  If you submit the contact form, your name, email address, and message are sent from this site&#39;s server to a private Discord channel using a webhook. Discord processes this information to deliver the message. Please do not include sensitive information in your submission.
                 </p>
 
                 <a
-                  href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+                  href="https://discord.com/privacy"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="project-link"

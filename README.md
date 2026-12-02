@@ -10,3 +10,13 @@ You can visit the website at any time [here](https://jqhxnn.vercel.app). I const
 ### Tech Stack
 
 I built this portfolio with [Next.js](https://nextjs.org), using JSX for the frontend and JavaScript for the backend API routes.
+
+### Contact form
+
+The contact form forwards messages to a Discord webhook. Set this server-side environment variable in `.env.local` for local development and in your deployment environment:
+
+```text
+DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/your-webhook-id/your-webhook-token
+```
+
+Keep the webhook URL secret: never use a `NEXT_PUBLIC_` prefix, commit it, or post it publicly. Anyone with the URL can send messages to its channel; revoke and replace the webhook if it is exposed. The endpoint only accepts standard Discord webhook URLs, disables mention notifications, limits and validates submitted fields, uses a hidden honeypot field to silently discard basic bot submissions, and does not log message contents. Avoid sending sensitive information through the form.
