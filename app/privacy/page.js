@@ -177,7 +177,7 @@ export default function Privacy() {
             </p>
           </div>
         </section>
-      <Footer />
+      <Footer showGetInTouch={false} showProjectSection={false} />
     </>
   );
 }

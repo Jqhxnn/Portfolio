@@ -9,23 +9,9 @@ export default function Footer({ showGetInTouch = true, showProjectSection = tru
   return (
     <footer className={`footer${isPrivacyPage ? " footer--minimal" : ""}`}>
       <div className="container">
-        {showGetInTouch && (
-          <div className="section-top fade show">
-            <h2>Get in Touch</h2>
-          </div>
-        )}
-
-        {showProjectSection && (
-          <div className="footer-content fade show">
-            <p>Have a project in mind?</p>
-            <p className="learning-tag">Still learning, but always open to connect.</p>
-
-            <a href="mailto:contact@jqhxnn.me" className="mail">
-              contact@jqhxnn.me
-            </a>
-          </div>
-        )}
-
+        <p className={"footer-text"}>
+          Thanks for visiting my portfolio! If you have any questions or want to collaborate, feel free to reach out. The best way to contact me is through my contact form. You can also find me on GitHub and Modrinth. I look forward to connecting with you!
+        </p>
         <div className="footer-bottom fade show">
           <p className="copyright">© 2026 Jqhxnn</p>
 

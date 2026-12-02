@@ -45,7 +45,7 @@ export default function Contact() {
         <section id="contact" className="section about-section">
             <div className="container">
                 <div className="section-top fade show">
-                    <h2>Contact</h2>
+                    <h2>Get in Touch</h2>
                 </div>
 
                 <div className="about fade show">
@@ -71,7 +71,7 @@ export default function Contact() {
                             autoComplete="name"
                             maxLength={100}
                             name="name"
-                            placeholder="Your name"
+                            placeholder="your name"
                             required
                         />
                     </label>
@@ -93,7 +93,7 @@ export default function Contact() {
                         <textarea
                             maxLength={5000}
                             name="message"
-                            placeholder="What’s on your mind?"
+                            placeholder="what’s on your mind?"
                             required
                             rows={6}
                         />

@@ -216,7 +216,7 @@ a {
 }
 
 .section-top {
-  margin-bottom: 28px;
+  margin-bottom: 10px;
 }
 
 .section-top h2 {
@@ -456,6 +456,11 @@ a {
   font-size: 14px;
 }
 
+.footer-text {
+  color: var(--muted);
+  font-size: 14px;
+}
+
 .mail {
   font-size: 18px;
   font-weight: 600;
@@ -465,6 +470,10 @@ a {
 
 .mail:hover {
   color: var(--accent-hover);
+}
+
+.footer-contact-link {
+  margin-top: 14px;
 }
 
 .footer-bottom {
