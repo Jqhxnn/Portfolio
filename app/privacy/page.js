@@ -15,6 +15,9 @@ export default function Privacy() {
           <div className="container">
 
             <div className="section-top fade show">
+              <br />
+              <br />
+              <br />
               <h1>Privacy</h1>
             </div>
 
