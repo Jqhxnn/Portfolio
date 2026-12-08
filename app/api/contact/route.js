@@ -1,3 +1,5 @@
+import { getCloudflareContext } from "@opennextjs/cloudflare";
+
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MAX_REQUEST_SIZE = 10_000;
 const MAX_DISCORD_FIELD_LENGTH = 1000;
@@ -108,7 +110,7 @@ export async function POST(request) {
     return Response.json({ error: "Please provide a valid name, email, and message." }, { status: 400 });
   }
 
-  const webhookUrl = process.env.DISCORD_WEBHOOK_URL;
+  const webhookUrl = getCloudflareContext().env.DISCORD_WEBHOOK_URL;
   if (!webhookUrl || webhookUrl.length > 300 || !isValidWebhookUrl(webhookUrl)) {
     console.error("Contact form is not configured with a valid Discord webhook URL.");
     return Response.json({ error: "Message delivery is not configured." }, { status: 503 });

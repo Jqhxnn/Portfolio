@@ -1,6 +1,7 @@
+import { getCloudflareContext } from "@opennextjs/cloudflare";
+
 export async function GET() {
-  const apiKey = process.env.LASTFM_API_KEY;
-  const username = process.env.LASTFM_USERNAME;
+  const { LASTFM_API_KEY: apiKey, LASTFM_USERNAME: username } = getCloudflareContext().env;
 
   if (!apiKey || !username) {
     return Response.json(null);
