@@ -1,0 +1,12 @@
+name = "portfolio"
+main = ".open-next/worker.js"
+compatibility_date = "2025-03-25"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+binding = "ASSETS"
+directory = ".open-next/assets"
+
+[[kv_namespaces]]
+binding = "WAVE_KV"
+id = "5d69795e7a82413a9531cb838e16a56a"
