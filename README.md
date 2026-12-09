@@ -34,3 +34,4 @@ Set the generated namespace ID as `WAVE_KV.id`, keeping the binding name `WAVE_K
 ```text
 npm run deploy
 ```
+
