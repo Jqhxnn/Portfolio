@@ -11,11 +11,9 @@ export async function GET() {
 
   try {
     const encodedUser = encodeURIComponent(username);
+    const baseUrl = "https://listenbrainz.org" + encodedUser;
 
-    const nowPlayingRes = await fetch(
-      `https://listenbrainz.org{encodedUser}/playing-now`,
-      { headers }
-    );
+    const nowPlayingRes = await fetch(baseUrl + "/playing-now", { headers });
 
     if (nowPlayingRes.ok) {
       const nowPlayingData = await nowPlayingRes.json();
@@ -28,10 +26,7 @@ export async function GET() {
       }
     }
 
-    const recentRes = await fetch(
-      `https://listenbrainz.org{encodedUser}/listens?count=1`,
-      { headers }
-    );
+    const recentRes = await fetch(baseUrl + "/listens?count=1", { headers });
 
     if (!recentRes.ok) {
       return Response.json(null);
@@ -57,15 +52,15 @@ function formatTrack(meta, isPlaying) {
   const artistName = meta.artist_name || "Unknown Artist";
   const releaseMbid = meta.mbid_mapping?.release_mbid || meta.additional_info?.release_mbid;
   const coverUrl = releaseMbid
-    ? `https://coverartarchive.org{releaseMbid}/front-250`
+    ? "https://coverartarchive.org" + releaseMbid + "/front-250"
     : "";
-  const searchQuery = encodeURIComponent(`${artistName} ${trackName}`);
+  const searchQuery = encodeURIComponent(artistName + " " + trackName);
 
   return {
     name: trackName,
     artist: { "#text": artistName },
     album: { "#text": meta.release_name || "" },
-    url: `https://listenbrainz.org{searchQuery}&search_type=recording`,
+    url: "https://listenbrainz.org" + searchQuery + "&search_type=recording",
     image: [
       { "#text": coverUrl, size: "small" },
       { "#text": coverUrl, size: "medium" },
