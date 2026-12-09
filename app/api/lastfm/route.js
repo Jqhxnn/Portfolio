@@ -3,12 +3,11 @@ export async function GET() {
   const username = process.env.LASTFM_USERNAME;
 
   if (!apiKey || !username) {
-    console.error("Missing LASTFM_API_KEY or LASTFM_USERNAME");
     return Response.json(null);
   }
 
   try {
-    const url = `https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=${encodeURIComponent(username)}&api_key=${encodeURIComponent(apiKey)}&format=json&limit=1`;
+    const url = `https://audioscrobbler.com{encodeURIComponent(username)}&api_key=${encodeURIComponent(apiKey)}&format=json&limit=1`;
     const res = await fetch(url, {
       headers: {
         "User-Agent": "Portfolio (https://jqhxnn.me)",
@@ -16,7 +15,6 @@ export async function GET() {
     });
 
     if (!res.ok) {
-      console.error("Last.fm API error:", res.status, await res.text());
       return Response.json(null);
     }
 
@@ -33,8 +31,7 @@ export async function GET() {
         "Cache-Control": "public, s-maxage=60, stale-while-revalidate=30",
       },
     });
-  } catch (err) {
-    console.error("Last.fm fetch failed:", err);
+  } catch {
     return Response.json(null);
   }
 }
