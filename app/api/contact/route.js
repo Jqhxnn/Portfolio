@@ -125,9 +125,6 @@ export async function POST(request) {
   ];
 
   try {
-    const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 10_000);
-
     const response = await fetch(webhookUrl, {
       method: "POST",
       headers: {
@@ -138,22 +135,21 @@ export async function POST(request) {
         embeds: [{ title: "New portfolio contact message", color: 0x7c9a6e, fields }],
         allowed_mentions: { parse: [] },
       }),
-      redirect: "error",
-      signal: controller.signal,
     });
 
-    clearTimeout(timeoutId);
-
     if (!response.ok) {
-      const errorText = await response.text();
-      console.error("Discord rejected contact form:", response.status, errorText);
-      return Response.json({ error: "Unable to send your message right now." }, { status: 502 });
+      const details = await response.text();
+      return Response.json(
+        { error: "Discord rejected request", status: response.status, details },
+        { status: 502 }
+      );
     }
 
     return Response.json({ status: "success" });
   } catch (err) {
-    console.error("Contact form Discord webhook request failed:", err);
-    return Response.json({ error: "Unable to send your message right now." }, { status: 502 });
+    return Response.json(
+      { error: "Fetch threw exception", details: err instanceof Error ? err.message : String(err) },
+      { status: 502 }
+    );
   }
-
 }
