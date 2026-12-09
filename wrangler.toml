@@ -12,4 +12,5 @@ binding = "WAVE_KV"
 id = "5d69795e7a82413a9531cb838e16a56a"
 
 [observability]
-enabled = false
+enabled = true
+invocation_logs = true
