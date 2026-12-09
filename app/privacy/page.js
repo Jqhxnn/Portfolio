@@ -124,19 +124,19 @@ export default function Privacy() {
                 <div className="project-top">
                   <span className="project-year">Service</span>
                   <div className="project-tags">
-                    <span className="tech-tag">Vercel</span>
+                    <span className="tech-tag">CloudFlare</span>
                     <span className="tech-tag">Hosting & Analytics</span>
                   </div>
                 </div>
 
-                <h3>Vercel</h3>
+                <h3>CloudFlare</h3>
 
                 <p>
-                  This site is hosted on Vercel and may use Vercel Analytics and Speed Insights to understand site performance and usage. Vercel may process technical information such as IP addresses, browser characteristics, pages visited, and performance metrics.
+                  This site is hosted on CloudFlare. CloudFlare may process technical information such as IP addresses, browser characteristics, pages visited, and performance metrics.
                 </p>
 
                 <a
-                  href="https://vercel.com/legal/privacy-policy"
+                  href="https://www.cloudflare.com/privacypolicy/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="project-link"
