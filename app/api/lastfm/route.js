@@ -10,8 +10,10 @@ export async function GET() {
   };
 
   try {
+    const encodedUser = encodeURIComponent(username);
+
     const nowPlayingRes = await fetch(
-      `https://listenbrainz.org{encodeURIComponent(username)}/playing-now`,
+      `https://listenbrainz.org{encodedUser}/playing-now`,
       { headers }
     );
 
@@ -27,7 +29,7 @@ export async function GET() {
     }
 
     const recentRes = await fetch(
-      `https://listenbrainz.org{encodeURIComponent(username)}/listens?count=1`,
+      `https://listenbrainz.org{encodedUser}/listens?count=1`,
       { headers }
     );
 
@@ -57,12 +59,13 @@ function formatTrack(meta, isPlaying) {
   const coverUrl = releaseMbid
     ? `https://coverartarchive.org{releaseMbid}/front-250`
     : "";
+  const searchQuery = encodeURIComponent(`${artistName} ${trackName}`);
 
   return {
     name: trackName,
     artist: { "#text": artistName },
     album: { "#text": meta.release_name || "" },
-    url: `https://listenbrainz.org{encodeURIComponent(`${artistName} ${trackName}`)}`,
+    url: `https://listenbrainz.org{searchQuery}&search_type=recording`,
     image: [
       { "#text": coverUrl, size: "small" },
       { "#text": coverUrl, size: "medium" },
