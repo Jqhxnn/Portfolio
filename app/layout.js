@@ -1,6 +1,4 @@
 import localFont from "next/font/local";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 const inter = localFont({
@@ -71,8 +69,6 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={`${inter.variable} ${ibmPlexMono.variable}`}>
         {children}
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   );

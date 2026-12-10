@@ -13,7 +13,6 @@ export default function Privacy() {
 
         <section id="privacy" className="section">
           <div className="container">
-
             <div className="section-top fade show">
               <br />
               <br />
@@ -174,13 +173,14 @@ export default function Privacy() {
               <br /><br />
               Johann Schneider<br />
               E-Mail:{" "}
-              <a href="mailto:contact@jqhxnn.me" className="mail">
-                contact@jqhxnn.me
+              <a href="mailto:hi@jqhxnn.me" className="mail">
+                hi@jqhxnn.me
               </a>
             </p>
           </div>
         </section>
-      <Footer showGetInTouch={false} showProjectSection={false} />
+
+      <Footer />
     </>
   );
 }

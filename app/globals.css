@@ -446,11 +446,6 @@ a {
   z-index: 1;
 }
 
-.footer--minimal {
-  border-top: none;
-  padding-top: 0;
-}
-
 .footer-content {
   margin-bottom: 16px;
 }

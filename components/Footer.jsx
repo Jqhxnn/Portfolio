@@ -2,12 +2,10 @@
 
 import { usePathname } from "next/navigation";
 
-export default function Footer({ showGetInTouch = true, showProjectSection = true }) {
-  const pathname = usePathname();
-  const isPrivacyPage = pathname === "/privacy";
+export default function Footer() {
 
   return (
-    <footer className={`footer${isPrivacyPage ? " footer--minimal" : ""}`}>
+    <footer className={"footer"}>
       <div className="container">
         <p className={"footer-text"}>
           Thanks for visiting my portfolio! If you have any questions or want to collaborate, feel free to reach out. The best way to contact me is through my contact form. You can also find me on GitHub and Modrinth. I look forward to connecting with you!
