@@ -221,7 +221,8 @@ export default function Projects() {
                 >
                   <path d="M7 17L17 7M17 7H7M17 7V17" />
                 </svg>
-                <a
+              </a>
+              <a
                   href="/uccli"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -238,7 +239,7 @@ export default function Projects() {
                   >
                     <path d="M7 17L17 7M17 7H7M17 7V17" />
                   </svg>
-                </a>
+
               </a>
             </div>
 
