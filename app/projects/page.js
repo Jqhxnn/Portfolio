@@ -99,6 +99,62 @@ export default function Projects() {
               <div className="project-top">
                 <span className="project-year">2026</span>
                 <div className="project-tags">
+                  <span className="tech-tag">Node.js</span>
+                  <span className="tech-tag">NPM</span>
+                </div>
+              </div>
+
+              <h3>cli-snake</h3>
+
+              <Image src={"/snake.webp"} alt="cli-snake preview" width={413} height={356} className={"project-image"} lazyload />
+
+              <p>
+                This is a terminal application developed in JavaScript that allows you to play snake in your terminal. I created this project for fun because I wanted a fun way to play snake.
+              </p>
+
+              <a
+                href="https://github.com/Jqhxnn/cli-snake"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project-link"
+              >
+                View on GitHub
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M7 17L17 7M17 7H7M17 7V17" />
+                </svg>
+              </a>
+              <br />
+              <a
+                href="/snake"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project-link"
+              >
+                View on NPM
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M7 17L17 7M17 7H7M17 7V17" />
+                </svg>
+              </a>
+            </div>
+
+            <div className="project fade show">
+              <div className="project-top">
+                <span className="project-year">2026</span>
+                <div className="project-tags">
                   <span className="tech-tag">Next.js</span>
                   <span className="tech-tag">React</span>
                 </div>
@@ -154,7 +210,7 @@ export default function Projects() {
                 rel="noopener noreferrer"
                 className="project-link"
               >
-                View Project
+                View on GitHub
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -165,6 +221,24 @@ export default function Projects() {
                 >
                   <path d="M7 17L17 7M17 7H7M17 7V17" />
                 </svg>
+                <a
+                  href="/uccli"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link"
+                >
+                  View on NPM
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
               </a>
             </div>
 
